@@ -1,0 +1,58 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="round"><rect width="1280" height="360" rx="20"/></clipPath>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#d9d6c9"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1280" height="360" fill="#F1F0EA"/>
+    <rect width="1280" height="360" fill="url(#dots)"/>
+
+    <!-- DAG edges -->
+    <g stroke="#0E9F6E" stroke-width="2.5" fill="none" opacity="0.85">
+      <path d="M240,180 C290,180 280,118 330,118"/>
+      <path d="M240,180 C290,180 280,242 330,242"/>
+      <path d="M460,118 C500,118 480,180 520,180"/>
+      <path d="M460,242 C500,242 480,180 520,180"/>
+    </g>
+
+    <!-- DAG nodes -->
+    <g font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" fill="#6b6858" text-anchor="middle">
+      <!-- input -->
+      <rect x="120" y="154" width="120" height="52" rx="10" fill="#ffffff" stroke="#cfccbf" stroke-width="1.5"/>
+      <circle cx="240" cy="180" r="4.5" fill="#0E9F6E"/>
+      <text x="180" y="185">input</text>
+      <!-- agent 1 -->
+      <rect x="330" y="92" width="130" height="52" rx="10" fill="#ffffff" stroke="#cfccbf" stroke-width="1.5"/>
+      <circle cx="330" cy="118" r="4.5" fill="#0E9F6E"/>
+      <circle cx="460" cy="118" r="4.5" fill="#0E9F6E"/>
+      <text x="395" y="123">agent</text>
+      <!-- agent 2 -->
+      <rect x="330" y="216" width="130" height="52" rx="10" fill="#ffffff" stroke="#cfccbf" stroke-width="1.5"/>
+      <circle cx="330" cy="242" r="4.5" fill="#0E9F6E"/>
+      <circle cx="460" cy="242" r="4.5" fill="#0E9F6E"/>
+      <text x="395" y="247">agent</text>
+      <!-- output -->
+      <rect x="520" y="154" width="120" height="52" rx="10" fill="#ffffff" stroke="#cfccbf" stroke-width="1.5"/>
+      <circle cx="520" cy="180" r="4.5" fill="#0E9F6E"/>
+      <text x="580" y="185">output</text>
+    </g>
+
+    <!-- logo mark -->
+    <rect x="720" y="145" width="52" height="52" rx="13" fill="#0E9F6E"/>
+    <g stroke="#ffffff" stroke-width="2.2" fill="#ffffff">
+      <line x1="734" y1="171" x2="757" y2="159"/>
+      <line x1="734" y1="171" x2="757" y2="183"/>
+      <circle cx="734" cy="171" r="3.6"/>
+      <circle cx="758" cy="159" r="3.6"/>
+      <circle cx="758" cy="183" r="3.6"/>
+    </g>
+
+    <!-- wordmark + tagline -->
+    <text x="790" y="188" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="62" font-weight="700" fill="#1b1a17">Runify</text>
+    <text x="792" y="228" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="18" fill="#0E9F6E">lightweight multi-agent orchestration</text>
+    <text x="792" y="256" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="14" fill="#8a8677">DAG engine · skills ecosystem · sandboxed agents</text>
+  </g>
+  <rect x="1" y="1" width="1278" height="358" rx="20" fill="none" stroke="#e3e0d4" stroke-width="2"/>
+</svg>
